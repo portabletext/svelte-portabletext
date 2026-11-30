@@ -39,7 +39,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@portabletext/toolkit": "^6.1.0"
+    "@portabletext/toolkit": "^6.1.1"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
