@@ -12,6 +12,6 @@ permissions:
 
 jobs:
   call:
-    uses: portabletext/.github/.github/workflows/changesets-from-conventional-commits.yml@58ab2e10a3faf018b1eaba17434c18d51fb4c157 # main
+    uses: portabletext/.github/.github/workflows/changesets-from-conventional-commits.yml@fe4e05ca55e46e96acdc60b1c99ac62006f98d1a # main
     if: github.event.pull_request.user.login == 'renovate[bot]'
     secrets: inherit
